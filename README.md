@@ -1,4 +1,4 @@
-# TEMpesT
+# TEMpesT: Testing Empirically for Memory Transistency
 An empirical full-system memory transistency model (MTM) testing framework
 
 **This repo is currently being updated.**
