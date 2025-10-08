@@ -1,0 +1,36 @@
+Read values: 1
+Final data values: 6 2
+Final PA values: 5 2 6 4
+Read values: 1
+Final data values: 3 2
+Final PA values: 6 2 3 4
+Read values: 1
+Final data values: 6 2
+Final PA values: 1 2 6 4
+Read values: 1
+Final data values: 5 2
+Final PA values: 1 2 5 4
+Read values: 1
+Final data values: 3 2
+Final PA values: 5 2 3 4
+Read values: 1
+Final data values: 5 2
+Final PA values: 6 2 5 4
+Read values: 3
+Final data values: 6 2
+Final PA values: 1 2 6 4
+Read values: 3
+Final data values: 5 2
+Final PA values: 1 2 5 4
+Read values: 6
+Final data values: 5 2
+Final PA values: 1 2 5 4
+Read values: 6
+Final data values: 3 2
+Final PA values: 5 2 3 4
+Read values: 6
+Final data values: 5 2
+Final PA values: 6 2 5 4
+Read values: 3
+Final data values: 5 2
+Final PA values: 6 2 5 4

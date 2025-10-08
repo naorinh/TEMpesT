@@ -1,0 +1,9 @@
+Read values: 2 3
+Final data values: 3 4
+Final PA values: 1 2 3 4
+Read values: 4 3
+Final data values: 3 4
+Final PA values: 1 2 3 4
+Read values: 4 1
+Final data values: 3 4
+Final PA values: 1 2 3 4

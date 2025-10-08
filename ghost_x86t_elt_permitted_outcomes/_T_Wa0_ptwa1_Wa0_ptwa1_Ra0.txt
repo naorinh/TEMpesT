@@ -1,0 +1,2 @@
+Read values: 4
+Final data values: 4 2

@@ -1,0 +1,12 @@
+Read values:
+Final data values: 7 2
+Final PA values: 5 2 7 4
+Read values:
+Final data values: 7 2
+Final PA values: 6 2 7 4
+Read values:
+Final data values: 3 2
+Final PA values: 7 2 3 4
+Read values:
+Final data values: 3 2
+Final PA values: 5 2 3 4

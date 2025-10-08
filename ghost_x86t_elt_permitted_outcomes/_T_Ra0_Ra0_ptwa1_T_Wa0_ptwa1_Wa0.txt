@@ -1,0 +1,12 @@
+Read values: 1 1
+Final data values: 4 2
+Read values: 1 3
+Final data values: 4 2
+Read values: 1 4
+Final data values: 4 2
+Read values: 3 3
+Final data values: 4 2
+Read values: 3 4
+Final data values: 4 2
+Read values: 4 4
+Final data values: 4 2
