@@ -45,6 +45,7 @@ python3 [ghost/sys_1VA/sys_2VA]_x86t_elt_program_generator.py -i <TransForm_outp
 - `-d` -- This flag indicates whether the input from TransForm is a directory with multiple input files. Leaving this flag out will assume a single file is specified.
 - `-o <program_output_directory>` -- Provide the directory path to contain all generated ELT C programs.
 - `-x <outputed_ELT_index_list_file>` -- The outputed ELT programs are numbered. Specify a filename here to store an index mapping the generated ELT numbers to the particular ELT descriptions they represent.
+
 Note that index files for the samnple program directories in this repo are also provided (`*_x86t_elt_index.txt` files).
 
 To ensure duplicate ELT programs are not tested (as some TransForm-generated ELT descriptions can lead to identical programs -- see Section 4.1 in the TEMpesT ACM TACO paper), you may find duplicates and remove them:
@@ -53,6 +54,7 @@ python3 identical_ELT_code_finder.py <ELT_program_directory> [<unique_ELT_progra
 ```
 - `<ELT_program_directory>` -- Provide the directory path containing all generated ELT C programs.
 - `<unique_ELT_program_directory>` -- Optionally, provide a separate directory path for copying only unique ELT programs into.
+
 Note that the directories of sample programs in this repo contain duplicate ELT programs as they are the full directory of programs generated from TransForm outputs.
 
 ## Running ELT programs and analyzing results
